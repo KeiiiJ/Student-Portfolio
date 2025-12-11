@@ -1,0 +1,75 @@
+/* Center the form container */
+.form-container {
+  width: 380px;
+  max-width: 920%;
+  box-sizing: border-box;
+  background: #ffffff;                 /* white card */
+  padding: 26px 22px;                  /* inner spacing */
+  border-radius: 30px;                 /* rounded edges */
+  box-shadow: 0 12px 30px rgba(2,6,23,0.08); /* soft depth */
+  border: 1px solid rgba(0,0,0,0.04);  /* subtle border */
+  text-align: center;                    /* keep labels aligned */
+}
+
+/* Make the login page content area fill the viewport and center the card */
+.content {
+  min-height: calc(100vh - 120px); /* leave room for navbar */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 12px; /* breathing room on small screens */
+  box-sizing: border-box;
+  background: transparent; /* let global page background show */
+}
+
+/* Embossed input style */
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  max-width: 300px;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  box-sizing: border-box;
+  background-color: #fafafa;
+
+  /* Embossed (raised) look */
+  box-shadow: inset 1px 1px 2px rgba(255, 255, 255, 0.8),
+              inset -2px -2px 5px rgba(0, 0, 0, 0.1),
+              2px 2px 4px rgba(0, 0, 0, 0.15);
+}
+
+/* Glow on focus */
+input[type="email"]:focus,
+input[type="password"]:focus {
+  border-color: #0A8C82;
+  outline: none;
+  box-shadow:
+    inset 1px 1px 2px rgba(255, 255, 255, 0.8),
+    inset -2px -2px 5px rgba(0, 0, 0, 0.1),
+    0 0 8px rgba(10, 140, 130, 0.4);
+}
+
+/* Button styling */
+button {
+  background-color: #0A8C82;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 20px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #086b63;
+}
+body {
+  background-image: url('BG.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
